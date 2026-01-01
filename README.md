@@ -152,3 +152,4 @@ src/main/resources/com/example/java2/
 - System tracks all contributions
 - Auto-marks item as completed when fully funded
 - Validates contribution amounts
+# I-wish
