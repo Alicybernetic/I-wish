@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.java2.DashboardController"
+            prefHeight="500.0" prefWidth="700.0"
+            style="-fx-background-color: linear-gradient(to bottom, #667eea 0%, #764ba2 100%);">
+
+    <VBox alignment="CENTER" spacing="30.0" AnchorPane.topAnchor="50" AnchorPane.leftAnchor="100" AnchorPane.rightAnchor="100">
+        
+        <Label fx:id="welcomeLabel" text="Welcome to iWish!" textFill="white" style="-fx-font-size: 32px; -fx-font-weight: bold;"/>
+        
+        <VBox spacing="15.0" alignment="CENTER" style="-fx-background-color: rgba(255,255,255,0.15); -fx-background-radius: 15; -fx-padding: 40;">
+            
+            <Label text="What would you like to do?" textFill="white" style="-fx-font-size: 18px;"/>
+            
+            <Button text="📝 My Wish List" onAction="#openMyWishList" 
+                    prefWidth="300" prefHeight="50"
+                    style="-fx-background-color: #4CAF50; -fx-text-fill: white; -fx-font-size: 16px; -fx-background-radius: 10; -fx-cursor: hand;"/>
+            
+            <Button text="🎁 Friends' Wish Lists" onAction="#openFriendsWishLists" 
+                    prefWidth="300" prefHeight="50"
+                    style="-fx-background-color: #2196F3; -fx-text-fill: white; -fx-font-size: 16px; -fx-background-radius: 10; -fx-cursor: hand;"/>
+            
+            <Button text="🚪 Logout" onAction="#logout" 
+                    prefWidth="300" prefHeight="50"
+                    style="-fx-background-color: #f44336; -fx-text-fill: white; -fx-font-size: 16px; -fx-background-radius: 10; -fx-cursor: hand;"/>
+        </VBox>
+        
+    </VBox>
+
+</AnchorPane>

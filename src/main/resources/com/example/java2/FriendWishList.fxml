@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.java2.FriendWishListController"
+            prefHeight="600.0" prefWidth="800.0"
+            style="-fx-background-color: linear-gradient(to bottom, #30cfd0 0%, #330867 100%);">
+
+    <VBox spacing="20.0" AnchorPane.topAnchor="20" AnchorPane.leftAnchor="20" AnchorPane.rightAnchor="20" AnchorPane.bottomAnchor="20">
+        
+        <Label fx:id="friendNameLabel" text="Friend's Wish List 🎁" textFill="white" style="-fx-font-size: 28px; -fx-font-weight: bold;"/>
+        
+        <HBox spacing="10.0">
+            <Button text="💰 Contribute to Selected Item" onAction="#contribute" 
+                    style="-fx-background-color: #4CAF50; -fx-text-fill: white; -fx-font-size: 14px; -fx-background-radius: 8; -fx-cursor: hand;"
+                    prefWidth="220" prefHeight="40"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Button text="⬅️ Back" onAction="#back" 
+                    style="-fx-background-color: #607D8B; -fx-text-fill: white; -fx-font-size: 14px; -fx-background-radius: 8; -fx-cursor: hand;"
+                    prefWidth="120" prefHeight="40"/>
+        </HBox>
+        
+        <TableView fx:id="wishListTable" VBox.vgrow="ALWAYS" 
+                   style="-fx-background-color: rgba(255,255,255,0.95); -fx-background-radius: 10;">
+            <columns>
+                <TableColumn fx:id="nameColumn" text="Item Name" prefWidth="200"/>
+                <TableColumn fx:id="priceColumn" text="Price ($)" prefWidth="100"/>
+                <TableColumn fx:id="descriptionColumn" text="Description" prefWidth="300"/>
+                <TableColumn fx:id="statusColumn" text="Status" prefWidth="150"/>
+            </columns>
+        </TableView>
+        
+    </VBox>
+
+</AnchorPane>
